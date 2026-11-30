@@ -1,10 +1,10 @@
 # Ember Clash — Two-Player Fighting Game
 
-[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
-[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/mikezhizhi/fighting-game-20261129/rank.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
-[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/mikezhizhi/fighting-game-20261129/reward.svg)](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200)
+[![make.fun](https://make.fun/badge/best-two-player-fighting-game-20261129-1200.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![rank](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/mikezhizhi/fighting-game-20261129/rank.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
+[![reward](https://make.fun/badge/best-two-player-fighting-game-20261129-1200/mikezhizhi/fighting-game-20261129/reward.svg)](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200)
 
-An original two-player fighting game built for the [make.fun bounty](https://make.fun/competitions/best-two-player-fighting-game-20261129-1200): **"Make the best two-player fighting game"**. Two fighters, one sunset arena, best of three rounds — played on one keyboard, or against the CPU.
+An original two-player fighting game built for the [make.fun bounty](https://make.fun/bounty/best-two-player-fighting-game-20261129-1200): **"Make the best two-player fighting game"**. Two fighters, one sunset arena, best of three rounds — played on one keyboard, or against the CPU.
 
 ## The fighters
 
